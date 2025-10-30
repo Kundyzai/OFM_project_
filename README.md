@@ -74,6 +74,7 @@ Historical data tracking water injection volume and tubing head pressure  for in
 
 ### 5️⃣ **Cumulative Oil Production Evolution**
 ![Cum_oil](output/CumOil.-ezgif.com-optimize.gif)
+*Full video available via [this link](videos/CUM_oil.mp4).*
 📊 *Comment:*  
 This animation demonstrates the cumulative growth of oil production throughout the development period. The smooth upward trend indicates stable field performance.  
 
@@ -82,7 +83,7 @@ This animation demonstrates the cumulative growth of oil production throughout t
 
 ### 6️⃣ **Cumulative Oil vs Water Production**
 ![CUM_oil,CUM_water](output/CumOil.CumWater-ezgif.com-video-to-gif-converter.gif)
-
+*Full video available via [this link](videos/Cum_Oil_Cum_Water.mp4).*
 🌊 *Comment:*  
 This visualization shows the concurrent evolution of cumulative oil and water production.  
 The widening gap between the curves reveals increasing water production over time, indicating water encroachment and the maturing stage of field development.  
@@ -93,6 +94,7 @@ OFM enables such comparative analyses to evaluate waterflood performance and for
 
 ### 7️⃣ **Water Cut Evolution**
 ![water_cut](output/Wc-ezgif.com-video-to-gif-converter.gif)
+*Full video available via [this link](videos/Wc2.mp4).*
 💦 *Comment:*  
 This animation illustrates the spatial and temporal evolution of water cut across the field from 2017 onward.Such grid maps in OFM are instrumental for diagnosing sweep efficiency, identifying early water breakthrough, and optimizing injection strategies.
 
@@ -101,7 +103,7 @@ This animation illustrates the spatial and temporal evolution of water cut acros
 
 ### 8️⃣ **Combined Oil Rate & Water Cut Trends**
 ![Daily_oil_rate_WC](output/Daily.OilRateWaterCutTime25Step-ezgif.com-video-to-gif-converter.gif)
-
+*Full video available via [this link](videos/Daily_Oil_Rate_Water_Cut.mp4).*
 ⚙️ *Comment:*  
 This dynamic plot integrates daily oil rate and water cut evolution on a single timeline.  
 The inverse correlation between declining oil rate and rising water cut visualizes the onset of water dominance in production.  
@@ -109,6 +111,14 @@ These trend combinations in OFM provide valuable insights for production optimiz
 
 
 ---
+### 9️⃣ Cumulative Water Injection Dynamics
+![WC_surface](output/Cum_Inj_Map-ezgif.com-video-to-gif-converter.gif)
+*Full video available via [this link](videos/Cum_Inj_Map.mp4).*
+
+💦 *Comment:* 
+This animation demonstrates the cumulative water injection distribution across the field over time.
+It visualizes injection front propagation and highlights the areas of highest injection activity.
+
 
 💬 *Final Note on Analysis:*  
 Beyond these visualizations, **OFM** enables a wide spectrum of analytical workflows — from well-level decline diagnostics and performance forecasting to field-wide pattern analysis and automated report generation.  
